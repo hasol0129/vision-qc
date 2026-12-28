@@ -1,0 +1,16 @@
+# 비밀값
+.env
+*.pem
+
+# Python
+.venv/
+__pycache__/
+
+# DB 데이터
+*.sqlite3
+pgdata/
+
+# 모델 가중치, 학습 데이터
+*.pt
+*.onnx
+data/
